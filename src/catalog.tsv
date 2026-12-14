@@ -509,12 +509,12 @@
 /2 Population and social processes/24 Social issues/2410-si-ndp/ps-si-ndp10.px	2025-09-02	Number of staff in non-state organizationsf by indicators and years
 /2 Population and social processes/24 Social issues/2410-si-ndp/ps-si-ndp11.px	2025-09-02	The area of buildings adjacent to or attached to other buildings by indicators and years
 /2 Population and social processes/24 Social issues/2410-si-ndp/ps-si-ndp12.px	2025-09-02	Financial inflows and expenditures by indicators and years
-/2 Population and social processes/25 Households/PS-hh-11-2022.px	2025-12-17	Poverty Level1 by years, marzes and indicators
-/2 Population and social processes/25 Households/PS-hh-1-2022.px	2025-12-10	Per capita consumer expenditures of the household by indicatord and years
-/2 Population and social processes/25 Households/PS-hh-3-2022.px	2025-12-10	Per capita consumer expenditures of the household on food by indicators and years
-/2 Population and social processes/25 Households/PS-hh-5-2022.px	2025-12-10	Consumed food dietary energy per capita by indicators and years
-/2 Population and social processes/25 Households/PS-hh-7-2022.px	2025-12-10	Percent of population whose food ration includes 70% of bread and potatoes by indicators and years
-/2 Population and social processes/25 Households/PS-hh-9-2022.px	2025-12-10	Percent of population consuming food with less than 2100 kilocalories daily by indicators and years
+/2 Population and social processes/25 Households/PS-hh-11-2022.px	2026-12-08	Poverty Level1 by years, marzes and indicators
+/2 Population and social processes/25 Households/PS-hh-1-2022.px	2026-12-08	Per capita consumer expenditures of the household by indicatord and years
+/2 Population and social processes/25 Households/PS-hh-3-2022.px	2026-12-08	Per capita consumer expenditures of the household on food by indicators and years
+/2 Population and social processes/25 Households/PS-hh-5-2022.px	2026-12-08	Consumed food dietary energy per capita by indicators and years
+/2 Population and social processes/25 Households/PS-hh-7-2022.px	2026-12-08	Percent of population whose food ration includes 70% of bread and potatoes by indicators and years
+/2 Population and social processes/25 Households/PS-hh-9-2022.px	2026-12-08	Percent of population consuming food with less than 2100 kilocalories daily by indicators and years
 /2 Population and social processes/26 Housing/261 Bnakfond/PS-hs-bn01.px	2026-10-21	Total area of housing stock by marzes and years
 /2 Population and social processes/26 Housing/261 Bnakfond/PS-hs-bn02.px	2026-10-21	The total area of the housing stock per capita by indicators, marzes and years
 /2 Population and social processes/26 Housing/261 Bnakfond/PS-hs-bn03.px	2026-10-21	The number of multiple dwellings by indicators, marzes and years
@@ -767,23 +767,23 @@
 /7 Food Security/FS-1-2025.px	2026-08-27	Ra National Food Balances by food commodity groups/food commodity, indicator and year
 /8 Environment/(A) Emissions of pollutants into the atmospheric air/EE-a1.px	2025-07-08	(A1)Emissions of pollutants into the atmospheric air by pollutants and years
 /8 Environment/(A) Emissions of pollutants into the atmospheric air/EE-a1-1.px	2025-07-08	(A1-1)Emissions of pollutants into the atmospheric air (per capita and per square) by pollutants and years
-/8 Environment/(A) Emissions of pollutants into the atmospheric air/EE-a2.px	2025-04-16	(A2)Ambient air quality in urban areas by cities, emissions and years
+/8 Environment/(A) Emissions of pollutants into the atmospheric air/EE-a2.px	2026-12-07	(A2)Ambient air quality in urban areas by cities, emissions and years
 /8 Environment/(A) Emissions of pollutants into the atmospheric air/EE-a3.px	2024-11-21	(A3)Consumption** of ozone-depleting substances by substance and years
-/8 Environment/(B) Climate change/(B2) Atmospheric precipitation, by years/EE-b2-1.px	2025-04-17	Amount of atmospheric precipitations and deviation from norm of 1961-1990 by months and years
-/8 Environment/(B) Climate change/(B2) Atmospheric precipitation, by years/EE-b2-2.px	2025-04-16	Concentration of controlled substances in atmospheric precipitations* by substances and years
+/8 Environment/(B) Climate change/(B2) Atmospheric precipitation, by years/EE-b2-1.px	2026-06-10	Amount of atmospheric precipitations and deviation from norm of 1961-1990 by months and years
+/8 Environment/(B) Climate change/(B2) Atmospheric precipitation, by years/EE-b2-2.px	2026-06-09	Concentration of controlled substances in atmospheric precipitations* by substances and years
 /8 Environment/(B) Climate change/(B3) Greenhouse gas emissions/EE-b3-1.px	2025-11-11	Absolute values of Greenhouse gas emissions* (Gg CO2 eq) by Greenhouse gases and years**
 /8 Environment/(B) Climate change/(B3) Greenhouse gas emissions/EE-b3-2.px	2025-11-11	Aggregated emissions of Greenhouse gas (Kt CO2 eq) by sectors and years*
-/8 Environment/(B) Climate change/EE-b1.px	2025-04-17	(B1)Average temperature of air and deviation from norm of 1961-1990 by months and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Lakes, reservoirs/EE-c11-L.px	2025-04-16	Water quality of Lake Sevan by points, indicators and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Nutrients in freshwater - groundwater/EE-c11.px	2025-04-16	Nutrients in freshwater - groundwater by observation points, indicators and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r1.px	2025-04-16	Water quality of River Aghstev by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r2.px	2025-04-16	Water quality of River Arpa by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r3.px	2025-04-16	Water quality of River Debed by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r4.px	2025-04-16	Water quality of River Hrazdan by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r5.px	2025-04-16	Water quality of River Megri by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r6.px	2025-04-16	Water quality of River Qasax by observation points, polutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r7.px	2025-04-16	Water quality of River Vorotan by observation points, pollutants and years
-/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r8.px	2025-04-16	Water quality of River Voxchi by observation points, pollutants and years
+/8 Environment/(B) Climate change/EE-b1.px	2026-06-10	(B1)Average temperature of air and deviation from norm of 1961-1990 by months and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Lakes, reservoirs/EE-c11-L.px	2026-06-09	Water quality of Lake Sevan by points, indicators and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Nutrients in freshwater - groundwater/EE-c11.px	2026-06-09	Nutrients in freshwater - groundwater by observation points, indicators and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r1.px	2026-06-09	Water quality of River Aghstev by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r2.px	2026-06-09	Water quality of River Arpa by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r3.px	2026-06-09	Water quality of River Debed by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r4.px	2026-06-09	Water quality of River Hrazdan by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r5.px	2026-06-09	Water quality of River Megri by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r6.px	2026-06-09	Water quality of River Qasax by observation points, polutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r7.px	2026-06-09	Water quality of River Vorotan by observation points, pollutants and years
+/8 Environment/(C) Water resources/9.(C10, C11) Water quality indicator, by observation points and years/Rivers/EE-c11-r8.px	2026-06-09	Water quality of River Voxchi by observation points, pollutants and years
 /8 Environment/(C) Water resources/13.(C16) Polluted waste water (without purification and insufficiently purified waste water), by years/EE-c16-1.px	2025-11-12	Polluted wastewater by indicators and years
 /8 Environment/(C) Water resources/13.(C16) Polluted waste water (without purification and insufficiently purified waste water), by years/EE-c16-2.px	2025-11-12	The content of hazardous substances in wastewaters by substances and years
 /8 Environment/(C) Water resources/EE-c1.px	2025-11-11	(C1)Renewable freshwater resources by indicators and years
@@ -793,7 +793,8 @@
 /8 Environment/(C) Water resources/EE-c2-1.px	2025-11-11	(C2-1)Freshwater abstraction by NACE and years
 /8 Environment/(C) Water resources/EE-c3.px	2025-11-11	(C3)Water use by NACE and years
 /8 Environment/(C) Water resources/EE-c4.px	2025-11-11	(C4)Household water use per capita by indicators and years
-/8 Environment/(C) Water resources/EE-c5.px	2025-11-11	(C5)Public water supply by purpose and years
+/8 Environment/(C) Water resources/EE-c5.px	2026-11-12	(C5)Public water supply by purpose and years
+/8 Environment/(C) Water resources/EE-c6.px	2026-12-07	(C6) Population connected to public water supply by indicators and years
 /8 Environment/(C) Water resources/EE-c7.px	2025-11-11	(C7)Water losses by NACE and years
 /8 Environment/(C) Water resources/EE-c9.px	2025-11-11	(C9) Drinking water quality by type of water supply, years and indicators
 /8 Environment/(D)  Biodiversity/EE-d1.px	2025-11-12	(D1)Main indicators specially protected areas by categories and years
@@ -807,14 +808,14 @@
 /8 Environment/(I) Waste/EE-i2.px	2025-07-08	(I2) Flow of hazardous waste (without municipal waste) by indicators and years
 /8 Environment/(J) Environmental financing/EE-j-1.px	2025-07-09	Curent expenditure for nature protection and fixed assets by indicators and years
 /8 Environment/(J) Environmental financing/EE-j-2.px	2025-07-09	Environmental taxes and payments for nature use by types and years
-/8 Environment/EE-min.px	2025-07-08	Mining of solid minerals by indicators and years
+/8 Environment/EE-min.px	2026-07-06	Mining of solid minerals by indicators and years
 /8 Environment/Environmental economic accounts/Water Accounts/EE-EE-WA-1.px	2024-11-29	Physical water use and supply table by years, indicators and NACE categories and types
 /8 Environment/Environmental economic accounts/Water Accounts/EE-EE-WA-2.px	2024-11-29	Physical water use and supply matrix inside economy by years, indicators and NACE categories and types
 /8 Environment/Environmental economic accounts/Water Accounts/EE-EE-WA-3.px	2026-01-21	Hybrid water supply table by years, indicators and NACE categories and types
 /8 Environment/Environmental economic accounts/Water Accounts/EE-EE-WA-4.px	2026-01-20	Hybrid water use table by years, indicators and NACE categories and types
 /8 Environment/Environmental economic accounts/Water Accounts/EE-EE-WA-5.px	2026-01-20	Key Indicators by type and years
 /8 Environment/Life quality/EE-lq-1.px	2021-12-02	Mortality rate attributed to household and ambient air pollution* by marzes and years
-/8 Environment/Life quality/EE-lq-10.px	2026-10-29	Environmental satisfaction of population* by type of complaint, marzes and years
+/8 Environment/Life quality/EE-lq-10.px	2026-12-08	Environmental satisfaction of population* by type of complaint, marzes and years
 /8 Environment/Life quality/EE-lq-12.px	2021-12-02	Annual mean levels of fine particulate matter in cities* by cities and observation stations and years
 /8 Environment/Life quality/EE-lq-2.px	2021-12-02	Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene* by marzes and years
 /8 Environment/Life quality/EE-lq-3.px	2021-12-02	Mortality rate attributed to unintentional poisoning* by marzes and years
